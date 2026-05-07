@@ -1,0 +1,450 @@
+body {
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  font-family: "DM Sans", sans-serif;
+}
+
+.hero {
+  background-image: url(assets/img/frame1.png);
+  background-position: center;
+  height: 100vh;
+  padding: 40px;
+  background-size: contain;
+  display: flex;
+  flex-direction: column;
+  justify-content: top;
+  align-items: left;
+  text-align: right;
+}
+
+.hero .hero-content {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  color: #a55165;
+  margin: 0px;
+  font-size: 100px;
+  padding: 0px;
+  margin-top: -30px;
+  font-weight: bold;
+
+}
+
+.hero-subhead {
+  color: #ffffff;
+}
+
+
+
+#hamburger {
+  text-decoration: none;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  padding-right: 24px;
+  border-radius: 8px;
+  color: #74070e;
+  font-weight: 900;
+}
+
+.hero p {
+  font-size: 24px;
+  position: relative;
+  bottom: 20px;
+}
+
+.offers-statement {
+  height: 40vh;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.offers-statement a {
+  margin-top: 20px;
+  text-decoration: none;
+  background: #fff;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  padding-right: 24px;
+  border-radius: 8px;
+  color: #74070e;
+  font-weight: bold;
+}
+
+.statement-head {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0px;
+}
+
+.statement-paragraph {
+  font-size: 18px;
+  font-weight: normal;
+  margin: 0px;
+}
+
+.services {
+  background-color: #74070e;
+  height: 60vh;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.services-subhead {
+  font-size: 20px;
+  font-weight: normal;
+  margin: 0px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.services-title {
+  font-size: 40px;
+  margin: 0;
+  color: white;
+}
+
+.service-card-title {
+  font-size: 20px;
+  margin: 0;
+  font-weight: bold;
+  color: white;
+}
+
+.services-cards {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 56px;
+  top: 56px;
+}
+
+.service-icons {
+  background-image: url(assets/img/frame1.png);
+  background: white;
+  padding: 16px;
+  height: 40px;
+  width: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 24px;
+  border-radius: 100px;
+}
+
+.service-icons {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  /* makes it a circle */
+  background-image: url('assets/img/nail1.jpg');
+  background-size: cover;
+  /* fills circle */
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+.service-icons1 {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  /* makes it a circle */
+  background-image: url(assets/img/nail4.jpg);
+  background-size: cover;
+  /* fills circle */
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.service-icons2 {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  /* makes it a circle */
+  background-image: url(assets/img/nail2.jpg);
+  background-size: cover;
+  /* fills circle */
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.service-icons3 {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  /* makes it a circle */
+  background-image: url(assets/img/nail3.jpg);
+  background-size: cover;
+  /* fills circle */
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.services-card-p {
+  color: white;
+}
+
+.welcome-section {
+  background-image: url(assets/img/frame1.png);
+  background-position: center;
+  height: 60vh;
+  padding: 16px;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.welcome-section a {
+  margin: 24px;
+  text-decoration: none;
+  background: #ffffff;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  padding-right: 24px;
+  border-radius: 8px;
+  color: #74070e;
+  font-weight: bold;
+}
+
+
+.welcome-head {
+  color: rgb(255, 255, 255);
+  font-size: 32px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.projects {
+  background-color: #ffffff;
+  height: 150vh;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.recents {
+  padding: 64px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.projects-title {
+  font-size: 60px;
+  margin: 0px;
+  color: #a55165;
+  padding-bottom: px;
+
+}
+
+.recents .project1 {
+  background-image: url(assets/img/nail1.jpg);
+  height: 30vh;
+  background-size: cover;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 0;
+  padding: 32px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.recents .project2 {
+  background-image: url(assets/img/nail2.jpg);
+  height: 30vh;
+  background-size: cover;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 0;
+  padding: 32px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.recents .project3 {
+  background-image: url(assets/img/nail3.jpg);
+  height: 30vh;
+  background-size: cover;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 0;
+  padding: 32px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.recents .project4 {
+  background-image: url(assets/img/nail4.jpg);
+  height: 30vh;
+  background-size: cover;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 0;
+  padding: 32px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.project-title {
+  margin: 0px;
+  text-align: left;
+  color: #74070e;
+  font-weight: 1000;
+}
+
+.project-des {
+  margin: 0px;
+  text-align: left;
+  color: #ffffff;
+}
+
+.buttons {
+  background-color: #fff;
+  height: 30vh;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.buttons-title {
+  font-size: 20px;
+  margin: 0;
+  font-weight: bold;
+  color: #74070e;
+  margin-bottom: 32px;
+}
+
+.buttons-container .buttons-cherry {
+  text-decoration: none;
+  background: #74070e;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  padding-right: 24px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.buttons-container .buttons-pink {
+  text-decoration: none;
+  background: #a55165;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  padding-right: 24px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: bold;
+  margin-left: 16px;
+}
+
+.offers-statement {
+  background-color: #74070e;
+  height: 70vh;
+  background-size: cover;
+}
+
+.footer {
+  height: 25vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+}
+
+.footer .footer-icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+
+.footer .footer-icons .service-icons {
+  color: white;
+  background: #74070e;
+  padding: 16px;
+  height: 40px;
+  width: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 24px;
+  border-radius: 100px;
+}
+
+.footer .copy-footer {
+  color: grey;
+  margin: 0;
+}
+
+.footer .copy-footer a {
+  color: #74070e;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+
+
